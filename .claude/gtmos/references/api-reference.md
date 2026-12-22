@@ -1243,7 +1243,7 @@ curl -X POST "https://graph.facebook.com/v22.0/{audience_id}/users" \
 ## Google Ads (Customer Match)
 
 **Auth:** OAuth2 Bearer token + developer token
-**Base URL:** `https://googleads.googleapis.com/v18`
+**Base URL:** `https://googleads.googleapis.com/v26`
 **Permissions:** Customer Match access on developer token
 
 | Action | Method | Endpoint | Notes |
